@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dr. Suraj Clinic</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        Welcome to Dr. Suraj's Clinic
+    </header>
+
+    <section>
+        <img src="clinic.jpg" width="200">
+
+        <div class="card">
+            <h2>Clinic Timing</h2>
+            <p>Mon–Sat: 9 AM – 2 PM & 5 PM – 9 PM</p>
+        </div>
+
+        <div class="card" style="margin-top: 30px;">
+            <h2>Book Appointment</h2>
+<div class="card" style="margin-top: 30px;">
+    <h2>Find Our Clinic</h2>
+    <p>Tap below to open in Google Maps</p>
+
+    <a href="https://maps.app.goo.gl/TBiyywM4LnKiCpmv9" target="_blank" 
+       style="
+            display: inline-block;
+            margin-top: 10px;
+            background: #28a745;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+       ">
+        📍 Open in Google Maps
+    </a>
+</div>
+
+
+            <form onsubmit="sendToWhatsApp(); return false;">
+
+                <input id="pname" type="text" placeholder="Full Name" required style="width: 90%; padding: 10px; margin: 5px;"><br>
+
+                <input id="age" type="number" placeholder="Age" required style="width: 90%; padding: 10px; margin: 5px;"><br>
+
+                <input id="problem" type="text" placeholder="Problem (e.g., Fever, Cough)" required style="width: 90%; padding: 10px; margin: 5px;"><br>
+
+                <input id="date" type="date" required style="width: 90%; padding: 10px; margin: 5px;"><br>
+
+                <input id="phone" type="tel" placeholder="Phone No." required style="width: 90%; padding: 10px; margin: 5px;"><br>
+
+                <button style="
+                    background: #1e90ff;
+                    color: white;
+                    padding: 10px 20px;
+                    border: none;
+                    border-radius: 5px;
+                    margin-top: 10px;
+                    cursor: pointer;
+                ">
+                    Submit
+                </button>
+            </form>
+        </div>
+
+    </section>
+<footer style="
+    background: #1e90ff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 40px;
+">
+    © 2025 Dr. Suraj Clinic | All Rights Reserved<br>
+    Contact: 7043468518
+</footer>
+
+</body>
+
+</html>
